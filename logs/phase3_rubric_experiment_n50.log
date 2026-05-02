@@ -1,0 +1,98 @@
+2026-04-25 13:02:36,773 | INFO     | Selected 50 samples across 13 questions
+2026-04-25 13:02:36,773 | INFO     | 
+============================================================
+2026-04-25 13:02:36,773 | INFO     | Grading 50 samples with WITH_RUBRIC prompt
+2026-04-25 13:02:36,773 | INFO     | Model: openai/gpt-5.2
+2026-04-25 13:02:36,773 | INFO     | ============================================================
+2026-04-25 13:02:49,997 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:02:51,805 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:02:53,502 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:02:55,299 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:02:57,679 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:02:59,455 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:00,958 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:02,506 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:03,997 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:05,940 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:05,944 | INFO     |   [10/50] ok=10, fail=0
+2026-04-25 13:03:08,247 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:10,206 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:12,029 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:13,831 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:15,379 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:17,034 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:18,684 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:20,323 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:21,861 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:23,782 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:23,784 | INFO     |   [20/50] ok=20, fail=0
+2026-04-25 13:03:25,318 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:26,773 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:28,329 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:29,800 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:31,640 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:33,167 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:34,585 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:36,373 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:37,992 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:39,568 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:39,573 | INFO     |   [30/50] ok=30, fail=0
+2026-04-25 13:03:41,401 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:43,292 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:44,635 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:46,229 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:47,809 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:49,350 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:51,006 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:52,691 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:54,510 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:56,022 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:56,025 | INFO     |   [40/50] ok=40, fail=0
+2026-04-25 13:03:57,458 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:03:58,960 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:00,547 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:01,974 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:03,454 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:05,005 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:06,565 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:08,146 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:09,679 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:11,225 | INFO     | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-25 13:04:11,230 | INFO     |   [50/50] ok=50, fail=0
+2026-04-25 13:04:11,536 | INFO     | 
+Saved WITH_RUBRIC results: C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\Data\grading\rubric_experiment\with_rubric_grades.json
+2026-04-25 13:04:11,550 | INFO     | 
+======================================================================
+2026-04-25 13:04:11,550 | INFO     | RUBRIC vs NO-RUBRIC EXPERIMENT RESULTS
+2026-04-25 13:04:11,550 | INFO     | ======================================================================
+2026-04-25 13:04:11,551 | INFO     |   Samples: 50 (across 13 questions)
+2026-04-25 13:04:11,551 | INFO     |   Model:   openai/gpt-5.2
+2026-04-25 13:04:11,552 | INFO     | ----------------------------------------------------------------------
+2026-04-25 13:04:11,552 | INFO     |   Metric                        WITH_RUBRIC       NO_RUBRIC
+2026-04-25 13:04:11,552 | INFO     |   ------------------------- --------------- ---------------
+2026-04-25 13:04:11,552 | INFO     |   MAE                                1.0100          0.8700
+2026-04-25 13:04:11,552 | INFO     |   MAE (normalized)                   0.4100          0.3570
+2026-04-25 13:04:11,552 | INFO     |   Exact match %                       14.0%           22.0%
+2026-04-25 13:04:11,552 | INFO     |   Within ±0.5 %                       42.0%           44.0%
+2026-04-25 13:04:11,553 | INFO     |   Within ±1.0 %                       62.0%           72.0%
+2026-04-25 13:04:11,553 | INFO     | ----------------------------------------------------------------------
+2026-04-25 13:04:11,553 | INFO     |   Winner: NO_RUBRIC (13.9% lower MAE)
+2026-04-25 13:04:11,553 | INFO     |   Wilcoxon: W=68, p=0.009686 (significant: YES)
+2026-04-25 13:04:11,553 | INFO     | ======================================================================
+2026-04-25 13:04:11,553 | INFO     | 
+Per-question breakdown:
+2026-04-25 13:04:11,553 | INFO     |   exam4_q1: WITH_RUBRIC MAE=0.625, NO_RUBRIC MAE=0.750 → WITH_RUBRIC (n=4)
+2026-04-25 13:04:11,553 | INFO     |   exam4_q10: WITH_RUBRIC MAE=0.333, NO_RUBRIC MAE=0.500 → WITH_RUBRIC (n=3)
+2026-04-25 13:04:11,553 | INFO     |   exam4_q11: WITH_RUBRIC MAE=0.812, NO_RUBRIC MAE=0.688 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q12: WITH_RUBRIC MAE=0.625, NO_RUBRIC MAE=0.375 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q13: WITH_RUBRIC MAE=2.438, NO_RUBRIC MAE=1.688 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q2: WITH_RUBRIC MAE=0.790, NO_RUBRIC MAE=0.850 → WITH_RUBRIC (n=5)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q3: WITH_RUBRIC MAE=1.000, NO_RUBRIC MAE=1.167 → WITH_RUBRIC (n=3)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q4: WITH_RUBRIC MAE=1.333, NO_RUBRIC MAE=1.167 → NO_RUBRIC (n=3)
+2026-04-25 13:04:11,554 | INFO     |   exam4_q5: WITH_RUBRIC MAE=0.500, NO_RUBRIC MAE=0.375 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,555 | INFO     |   exam4_q6: WITH_RUBRIC MAE=1.125, NO_RUBRIC MAE=0.875 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,555 | INFO     |   exam4_q7: WITH_RUBRIC MAE=1.183, NO_RUBRIC MAE=0.917 → NO_RUBRIC (n=3)
+2026-04-25 13:04:11,555 | INFO     |   exam4_q8: WITH_RUBRIC MAE=1.125, NO_RUBRIC MAE=1.000 → NO_RUBRIC (n=4)
+2026-04-25 13:04:11,555 | INFO     |   exam4_q9: WITH_RUBRIC MAE=1.200, NO_RUBRIC MAE=1.000 → NO_RUBRIC (n=5)
+2026-04-25 13:04:11,555 | INFO     | 
+Saved analysis: C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\Data\grading\rubric_experiment\rubric_vs_norubric_analysis.json

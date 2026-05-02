@@ -1,0 +1,28 @@
+2026-02-17 18:25:22,138 | INFO     | ============================================================
+2026-02-17 18:25:22,138 | INFO     | Phase 1 – Data Restructuring & Sanitization
+2026-02-17 18:25:22,138 | INFO     | ============================================================
+2026-02-17 18:25:22,141 | INFO     | Processing exam 1: CC1 - CSV - Sheet1.csv
+2026-02-17 18:25:22,141 | INFO     |   Columns: 30, Student rows: 19
+2026-02-17 18:25:22,141 | INFO     |   Detected 7 question groups: ['Q5_ClasseEmploye', 'Q6_InterfacePrime', 'Q7_ClasseManager', 'Q8_ClasseDeveloppeur', 'Q9_ClasseProjet', 'Q10_ClasseEntreprise', 'Q11_Main']
+2026-02-17 18:25:22,141 | INFO     |   Applied text correction for exam1_q3
+2026-02-17 18:25:22,141 | INFO     |   Results: 125 records, 8 empty + 0 null removed
+2026-02-17 18:25:22,141 | INFO     |   Saved → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\processed\processed_exam1.json
+2026-02-17 18:25:22,141 | INFO     | Processing exam 2: CC2 - CSV - Sheet1.csv
+2026-02-17 18:25:22,141 | INFO     |   Columns: 50, Student rows: 19
+2026-02-17 18:25:22,141 | INFO     |   Detected 12 question groups: ['Ex2_Extension_Phone', 'Ex3_Q1_ForEach', 'Ex3_Q2_Map', 'Ex3_Q3_Filter', 'Ex3_Q4_SortedBy', 'Ex3_Q5_AnyExists', 'Ex3_Q6_Chaining', 'Ex3_Q7_TotalSafi', 'Ex3_Q8_FirstMode', 'Ex3_Q9_Cancelled', 'Ex3_Q10_MaxPaid', 'Ex3_Q11_Top3']
+2026-02-17 18:25:22,146 | INFO     |   Results: 211 records, 17 empty + 0 null removed
+2026-02-17 18:25:22,149 | INFO     |   Saved → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\processed\processed_exam2.json
+2026-02-17 18:25:22,149 | INFO     | Processing exam 3: CC3 - CSV - Sheet1.csv
+2026-02-17 18:25:22,149 | INFO     |   Columns: 30, Student rows: 18
+2026-02-17 18:25:22,149 | INFO     |   Detected 7 question groups: ['Ex2_Q1_EnumStatut', 'Ex2_Q2_ClassCourse', 'Ex2_Q3_CoutFinal', 'Ex2_Q4_Companion', 'Ex2_Q5_NbChauffeurs', 'Ex2_Q6_Selection', 'Ex2_Q7_ExtDouble']
+2026-02-17 18:25:22,149 | INFO     |   Results: 125 records, 1 empty + 0 null removed
+2026-02-17 18:25:22,151 | INFO     |   Saved → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\processed\processed_exam3.json
+2026-02-17 18:25:22,152 | INFO     | ------------------------------------------------------------
+2026-02-17 18:25:22,152 | INFO     | Processing HELD-OUT test set (not for training)
+2026-02-17 18:25:22,152 | INFO     | Processing exam 4: Final Exam - Sheet1.csv
+2026-02-17 18:25:22,152 | INFO     |   Columns: 54, Student rows: 20
+2026-02-17 18:25:22,153 | INFO     |   Detected 13 question groups: ['P1_Q1_Extension_isValidCIN', 'P2_Q2_ClasseAbstractPersonne', 'P2_Q3_ClasseMedecin', 'P2_Q4_ClassePatient', 'P3_Q5_EnumStatut', 'P3_Q6_ClasseRdv', 'P3_Q7_SealedResultatAnalyse', 'P3_Q8_FonctionAfficherResultat', 'P4_Q9_GestionHopital_Singleton', 'P4_Q10_AjouterMedecin', 'P4_Q11_ModifierSalaire', 'P4_Q12_SupprimerMedecin', 'P4_Q13_FonctionsOrdreSuperieur']
+2026-02-17 18:25:22,153 | INFO     |   Results: 255 records, 5 empty + 0 null removed
+2026-02-17 18:25:22,156 | INFO     |   Saved → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\processed\test\processed_exam4.json
+2026-02-17 18:25:22,156 | INFO     | Summary report → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\reports\phase1_summary.md
+2026-02-17 18:25:22,156 | INFO     | Phase 1 complete.

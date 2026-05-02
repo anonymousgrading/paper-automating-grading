@@ -1,0 +1,29 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "paper_label": "Qwen3.5-0.8B",
+  "method": "Standard PEFT, bfloat16 precision",
+  "quantization": "none",
+  "note": "Primary deployment target \u2014 CPU-runnable after fine-tuning",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "epochs": 3,
+  "learning_rate": 0.0002,
+  "lr_schedule": "cosine",
+  "effective_batch_size": 16,
+  "gradient_accumulation_steps": 8,
+  "per_device_batch_size": 2,
+  "platform": "Google Colab (NVIDIA Tesla T4, 16 GB)",
+  "random_seed": 42,
+  "max_seq_length": 512,
+  "training_data": "exp_A \u2014 real (461) + synthetic (1,031) = 1,445 records"
+}

@@ -1,0 +1,83 @@
+{
+  "experiment": "rubric_vs_no_rubric",
+  "model": "gpt-5.2",
+  "total_cases": 52,
+  "conditions": {
+    "no_rubric": {
+      "condition": "no_rubric",
+      "n": 52,
+      "parse_failures": 0,
+      "mae": 0.6894,
+      "exact_match_rate_pct": 26.92,
+      "within_half_point_rate_pct": 51.92,
+      "per_question_mae": {
+        "exam1_q1": 1.375,
+        "exam1_q2": 0.75,
+        "exam1_q3": 0.45,
+        "exam1_q4": 0.075,
+        "exam1_q5": 0.5,
+        "exam1_q6": 1.5,
+        "exam1_q7": 1.2,
+        "exam2_q1": 1.375,
+        "exam2_q10": 0.875,
+        "exam2_q11": 1.0,
+        "exam2_q12": 0.625,
+        "exam2_q2": 0.725,
+        "exam2_q3": 0.25,
+        "exam2_q4": 0.4,
+        "exam2_q5": 0.0,
+        "exam2_q6": 0.55,
+        "exam2_q7": 0.3,
+        "exam2_q8": 0.2,
+        "exam2_q9": 0.65,
+        "exam3_q1": 0.0,
+        "exam3_q2": 0.25,
+        "exam3_q3": 0.875,
+        "exam3_q4": 1.0,
+        "exam3_q5": 0.875,
+        "exam3_q6": 0.375,
+        "exam3_q7": 1.75
+      }
+    },
+    "with_rubric": {
+      "condition": "with_rubric",
+      "n": 52,
+      "parse_failures": 0,
+      "mae": 0.7663,
+      "exact_match_rate_pct": 25.0,
+      "within_half_point_rate_pct": 44.23,
+      "per_question_mae": {
+        "exam1_q1": 1.375,
+        "exam1_q2": 1.0,
+        "exam1_q3": 0.4,
+        "exam1_q4": 0.125,
+        "exam1_q5": 0.25,
+        "exam1_q6": 2.0,
+        "exam1_q7": 1.5,
+        "exam2_q1": 1.875,
+        "exam2_q10": 0.875,
+        "exam2_q11": 0.75,
+        "exam2_q12": 0.625,
+        "exam2_q2": 0.625,
+        "exam2_q3": 0.1,
+        "exam2_q4": 0.5,
+        "exam2_q5": 0.0,
+        "exam2_q6": 1.0,
+        "exam2_q7": 0.3,
+        "exam2_q8": 0.25,
+        "exam2_q9": 0.75,
+        "exam3_q1": 0.5,
+        "exam3_q2": 0.5,
+        "exam3_q3": 0.875,
+        "exam3_q4": 1.5,
+        "exam3_q5": 0.625,
+        "exam3_q6": 0.375,
+        "exam3_q7": 1.25
+      }
+    }
+  },
+  "decision": {
+    "recommendation": "NO_RUBRIC",
+    "reason": "No-rubric MAE (0.6894) < With-rubric MAE (0.7663)"
+  }
+}

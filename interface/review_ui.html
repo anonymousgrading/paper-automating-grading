@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthetic Answer Review Tool</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f111a;
+    --surface: #1a1d2e;
+    --surface2: #232740;
+    --border: #2e3348;
+    --text: #e4e8f1;
+    --text-dim: #8b92a8;
+    --accent: #7c5cfc;
+    --accent-glow: rgba(124,92,252,0.15);
+    --green: #34d399;
+    --green-bg: rgba(52,211,153,0.12);
+    --red: #f87171;
+    --red-bg: rgba(248,113,113,0.12);
+    --amber: #fbbf24;
+    --amber-bg: rgba(251,191,36,0.12);
+    --blue: #60a5fa;
+    --blue-bg: rgba(96,165,250,0.12);
+    --radius: 12px;
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── TOP BAR ── */
+  .topbar {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(15,17,26,0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 24px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .topbar h1 { font-size: 16px; font-weight: 600; white-space: nowrap; }
+  .topbar .progress-wrap {
+    flex: 1; display: flex; align-items: center; gap: 10px;
+  }
+  .progress-bar {
+    flex: 1; height: 6px; background: var(--surface2); border-radius: 3px; overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%; background: linear-gradient(90deg, var(--accent), var(--green));
+    border-radius: 3px; transition: width 0.3s;
+  }
+  .progress-text { font-size: 13px; color: var(--text-dim); white-space: nowrap; }
+
+  /* ── NAV ── */
+  .nav {
+    display: flex; gap: 8px; align-items: center;
+  }
+  .nav button {
+    background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+    padding: 7px 16px; border-radius: 8px; cursor: pointer; font-size: 13px;
+    font-family: 'Inter', sans-serif; transition: all 0.15s;
+  }
+  .nav button:hover { background: var(--accent); border-color: var(--accent); }
+  .nav button:disabled { opacity: 0.3; cursor: not-allowed; }
+  .nav .current { font-weight: 600; font-size: 14px; color: var(--accent); min-width: 60px; text-align: center; }
+
+  /* ── MAIN LAYOUT ── */
+  .main {
+    max-width: 1200px; margin: 0 auto; padding: 24px;
+    display: grid; grid-template-columns: 1fr 340px; gap: 20px;
+  }
+
+  /* ── CODE CARD ── */
+  .code-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+  }
+  .code-header {
+    padding: 14px 20px; border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .code-header .badge {
+    font-size: 11px; font-weight: 600; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px;
+  }
+  .badge-exam { background: var(--blue-bg); color: var(--blue); }
+  .badge-temp { background: var(--amber-bg); color: var(--amber); }
+  .badge-score { background: var(--green-bg); color: var(--green); }
+
+  .question-box {
+    padding: 16px 20px; border-bottom: 1px solid var(--border);
+    background: rgba(124,92,252,0.04);
+  }
+  .question-box summary {
+    cursor: pointer; font-size: 13px; font-weight: 500;
+    color: var(--accent); user-select: none;
+  }
+  .question-box .q-text {
+    margin-top: 10px; font-size: 13px; color: var(--text-dim);
+    line-height: 1.6; white-space: pre-wrap;
+  }
+
+  .code-body {
+    padding: 0; max-height: 55vh; overflow-y: auto;
+  }
+  .code-body::-webkit-scrollbar { width: 6px; }
+  .code-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  .code-table {
+    width: 100%; border-collapse: collapse; font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; line-height: 1.7;
+  }
+  .code-table td { padding: 0 16px; vertical-align: top; }
+  .line-num {
+    width: 45px; text-align: right; color: var(--text-dim);
+    user-select: none; opacity: 0.5; padding-right: 16px !important;
+    border-right: 1px solid var(--border);
+  }
+  .line-code {
+    white-space: pre; padding-left: 20px !important;
+  }
+  .code-table tr:hover { background: rgba(124,92,252,0.04); }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    display: flex; flex-direction: column; gap: 16px;
+  }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px;
+  }
+  .panel h3 {
+    font-size: 12px; text-transform: uppercase; letter-spacing: 1px;
+    color: var(--text-dim); margin-bottom: 14px;
+  }
+
+  /* ── TOGGLE BUTTONS ── */
+  .toggle-group { display: flex; flex-direction: column; gap: 10px; }
+
+  .toggle-row {
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .toggle-label { font-size: 13px; font-weight: 500; }
+
+  .toggle-btns { display: flex; gap: 4px; }
+  .toggle-btns button {
+    font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600;
+    padding: 5px 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--text-dim);
+    transition: all 0.15s;
+  }
+  .toggle-btns button.yes.active { background: var(--green-bg); color: var(--green); border-color: var(--green); }
+  .toggle-btns button.no.active { background: var(--red-bg); color: var(--red); border-color: var(--red); }
+  .toggle-btns button:hover { opacity: 0.85; }
+
+  /* ── QUALITY CHIPS ── */
+  .quality-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+  }
+  .quality-chip {
+    font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 500;
+    padding: 8px 10px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--text-dim);
+    text-align: center; transition: all 0.15s;
+  }
+  .quality-chip:hover { border-color: var(--accent); color: var(--text); }
+  .quality-chip.active { background: var(--accent-glow); color: var(--accent); border-color: var(--accent); }
+
+  /* ── NOTES ── */
+  .notes-input {
+    width: 100%; min-height: 70px; padding: 10px;
+    font-family: 'Inter', sans-serif; font-size: 13px;
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 8px; color: var(--text); resize: vertical;
+    outline: none;
+  }
+  .notes-input:focus { border-color: var(--accent); }
+
+  /* ── ACTION BUTTONS ── */
+  .actions { display: flex; gap: 8px; }
+  .btn-save {
+    flex: 1; padding: 12px; border: none; border-radius: 8px;
+    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-secondary { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+  .btn-secondary:hover { border-color: var(--accent); }
+
+  /* ── STATUS ── */
+  .status-dot {
+    display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+    margin-right: 6px;
+  }
+  .dot-done { background: var(--green); }
+  .dot-partial { background: var(--amber); }
+  .dot-pending { background: var(--text-dim); opacity: 0.3; }
+
+  /* ── MINIMAP ── */
+  .minimap {
+    display: flex; flex-wrap: wrap; gap: 3px; padding: 8px 0;
+  }
+  .minimap-dot {
+    width: 14px; height: 14px; border-radius: 3px;
+    cursor: pointer; transition: all 0.1s; font-size: 0;
+    border: 1px solid transparent;
+  }
+  .minimap-dot:hover { transform: scale(1.3); }
+  .minimap-dot.done { background: var(--green); opacity: 0.7; }
+  .minimap-dot.partial { background: var(--amber); opacity: 0.7; }
+  .minimap-dot.pending { background: var(--surface2); border-color: var(--border); }
+  .minimap-dot.current { border-color: var(--accent); box-shadow: 0 0 6px var(--accent); }
+
+  /* ── LOAD SCREEN ── */
+  .load-screen {
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center; min-height: 80vh; gap: 20px;
+  }
+  .load-screen h2 { font-size: 22px; }
+  .load-screen p { color: var(--text-dim); font-size: 14px; max-width: 500px; text-align: center; }
+  .file-input-wrap {
+    position: relative; overflow: hidden; display: inline-block;
+  }
+  .file-input-wrap input[type=file] {
+    position: absolute; left: 0; top: 0; opacity: 0;
+    width: 100%; height: 100%; cursor: pointer;
+  }
+  .file-label {
+    display: inline-block; padding: 14px 32px;
+    background: var(--accent); color: #fff; border-radius: 10px;
+    font-weight: 600; font-size: 15px; cursor: pointer;
+  }
+  .file-label:hover { filter: brightness(1.1); }
+
+  .hidden { display: none !important; }
+
+  @media (max-width: 900px) {
+    .main { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── LOAD SCREEN ── -->
+<div id="loadScreen" class="load-screen">
+  <h2>Synthetic Answer Review Tool</h2>
+  <p>Load <code>human_review_sample.json</code> to begin reviewing synthetic student answers. Your annotations are saved locally and can be exported when done.</p>
+  <div class="file-input-wrap">
+    <span class="file-label">Load JSON File</span>
+    <input type="file" id="fileInput" accept=".json">
+  </div>
+</div>
+
+<!-- ── MAIN APP ── -->
+<div id="app" class="hidden">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h1>Review Tool</h1>
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span class="progress-text" id="progressText">0 / 78 reviewed</span>
+    </div>
+    <div class="nav">
+      <button onclick="navigate(-1)" id="btnPrev">&larr; Prev</button>
+      <span class="current" id="navCurrent">1 / 78</span>
+      <button onclick="navigate(1)" id="btnNext">Next &rarr;</button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- CODE CARD -->
+    <div class="code-card">
+      <div class="code-header">
+        <div style="display:flex;gap:8px;align-items:center;">
+          <span class="badge badge-exam" id="badgeExam">Exam 1</span>
+          <span class="badge badge-score" id="badgeScore">3.0 pts</span>
+          <span class="badge badge-temp" id="badgeTemp">temp 0.4</span>
+        </div>
+        <span style="font-size:13px;font-weight:600;color:var(--accent)" id="badgeQid">exam1_q1</span>
+      </div>
+      <details class="question-box">
+        <summary>Show Exam Question</summary>
+        <div class="q-text" id="questionText"></div>
+      </details>
+      <div class="code-body">
+        <table class="code-table" id="codeTable"></table>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <!-- Boolean toggles -->
+      <div class="panel">
+        <h3>Assessment</h3>
+        <div class="toggle-group">
+          <div class="toggle-row">
+            <span class="toggle-label">Realistic?</span>
+            <div class="toggle-btns">
+              <button class="yes" onclick="setField('is_realistic',true)">Yes</button>
+              <button class="no" onclick="setField('is_realistic',false)">No</button>
+            </div>
+          </div>
+          <div class="toggle-row">
+            <span class="toggle-label">Valid Kotlin?</span>
+            <div class="toggle-btns">
+              <button class="yes" onclick="setField('is_valid_kotlin',true)">Yes</button>
+              <button class="no" onclick="setField('is_valid_kotlin',false)">No</button>
+            </div>
+          </div>
+          <div class="toggle-row">
+            <span class="toggle-label">Property Names?</span>
+            <div class="toggle-btns">
+              <button class="yes" onclick="setField('property_names_correct',true)">Yes</button>
+              <button class="no" onclick="setField('property_names_correct',false)">No</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quality level -->
+      <div class="panel">
+        <h3>Quality Level</h3>
+        <div class="quality-grid">
+          <div class="quality-chip" onclick="setField('quality_level','correct')">Correct</div>
+          <div class="quality-chip" onclick="setField('quality_level','minor_error')">Minor Error</div>
+          <div class="quality-chip" onclick="setField('quality_level','major_error')">Major Error</div>
+          <div class="quality-chip" onclick="setField('quality_level','incomplete')">Incomplete</div>
+          <div class="quality-chip" onclick="setField('quality_level','nonsense')">Nonsense</div>
+          <div class="quality-chip" onclick="setField('quality_level','compile_error')">Compile Error</div>
+        </div>
+      </div>
+
+      <!-- Notes -->
+      <div class="panel">
+        <h3>Notes</h3>
+        <textarea class="notes-input" id="notesInput" placeholder="Optional observations..." oninput="saveNotes()"></textarea>
+      </div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <button class="btn-save btn-primary" onclick="exportJSON()">Export JSON</button>
+        <button class="btn-save btn-secondary" onclick="exportStats()">View Stats</button>
+      </div>
+
+      <!-- Minimap -->
+      <div class="panel">
+        <h3>Overview</h3>
+        <div class="minimap" id="minimap"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── STATS MODAL ── -->
+<div id="statsModal" class="hidden" style="position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;" onclick="if(event.target===this)this.classList.add('hidden')">
+  <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px;max-width:500px;width:90%;">
+    <h3 style="margin-bottom:16px;font-size:16px;">Review Statistics</h3>
+    <div id="statsContent" style="font-size:13px;line-height:2;"></div>
+    <button class="btn-save btn-secondary" style="margin-top:16px;width:100%;" onclick="document.getElementById('statsModal').classList.add('hidden')">Close</button>
+  </div>
+</div>
+
+<script>
+let data = [];
+let currentIdx = 0;
+
+// ── LOAD FILE ──
+document.getElementById('fileInput').addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    try {
+      data = JSON.parse(ev.target.result);
+      // Try to restore from localStorage
+      const saved = localStorage.getItem('review_data');
+      if (saved) {
+        const savedData = JSON.parse(saved);
+        if (savedData.length === data.length) {
+          if (confirm('Found saved progress. Restore it?')) {
+            data = savedData;
+          }
+        }
+      }
+      document.getElementById('loadScreen').classList.add('hidden');
+      document.getElementById('app').classList.remove('hidden');
+      buildMinimap();
+      render();
+    } catch (err) {
+      alert('Invalid JSON: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+});
+
+// ── NAVIGATION ──
+function navigate(delta) {
+  currentIdx = Math.max(0, Math.min(data.length - 1, currentIdx + delta));
+  render();
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'TEXTAREA') return;
+  if (e.key === 'ArrowLeft') navigate(-1);
+  if (e.key === 'ArrowRight') navigate(1);
+  if (e.key === '1') setField('is_realistic', true);
+  if (e.key === '2') setField('is_valid_kotlin', true);
+  if (e.key === '3') setField('property_names_correct', true);
+});
+
+// ── RENDER ──
+function render() {
+  const r = data[currentIdx];
+  if (!r) return;
+
+  // Header
+  document.getElementById('badgeExam').textContent = `Exam ${r.exam}`;
+  document.getElementById('badgeScore').textContent = `${r.max_score} pts`;
+  document.getElementById('badgeTemp').textContent = `temp ${r.temperature}`;
+  document.getElementById('badgeQid').textContent = r.question_id;
+
+  // Question
+  document.getElementById('questionText').textContent = r.question_text || '';
+
+  // Code — format line by line
+  const code = r.synthetic_answer || '';
+  const lines = code.split('\n');
+  const table = document.getElementById('codeTable');
+  table.innerHTML = '';
+  lines.forEach((line, i) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td class="line-num">${i + 1}</td><td class="line-code">${escapeHtml(line)}</td>`;
+    table.appendChild(tr);
+  });
+
+  // Nav
+  document.getElementById('navCurrent').textContent = `${currentIdx + 1} / ${data.length}`;
+  document.getElementById('btnPrev').disabled = currentIdx === 0;
+  document.getElementById('btnNext').disabled = currentIdx === data.length - 1;
+
+  // Toggle states
+  updateToggles('is_realistic', r.is_realistic);
+  updateToggles('is_valid_kotlin', r.is_valid_kotlin);
+  updateToggles('property_names_correct', r.property_names_correct);
+
+  // Quality chips
+  document.querySelectorAll('.quality-chip').forEach(chip => {
+    chip.classList.toggle('active', chip.textContent.toLowerCase().replace(' ', '_') === r.quality_level);
+  });
+
+  // Notes
+  document.getElementById('notesInput').value = r.reviewer_notes || '';
+
+  // Progress
+  updateProgress();
+  updateMinimap();
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+function updateToggles(field, value) {
+  const rows = document.querySelectorAll('.toggle-row');
+  rows.forEach(row => {
+    const label = row.querySelector('.toggle-label').textContent.toLowerCase();
+    const fieldMap = {
+      'realistic?': 'is_realistic',
+      'valid kotlin?': 'is_valid_kotlin',
+      'property names?': 'property_names_correct'
+    };
+    if (fieldMap[label] !== field) return;
+    row.querySelectorAll('.toggle-btns button').forEach(btn => {
+      btn.classList.remove('active');
+      if (btn.classList.contains('yes') && value === true) btn.classList.add('active');
+      if (btn.classList.contains('no') && value === false) btn.classList.add('active');
+    });
+  });
+}
+
+// ── SET FIELD ──
+function setField(field, value) {
+  data[currentIdx][field] = value;
+  save();
+  render();
+}
+
+function saveNotes() {
+  data[currentIdx].reviewer_notes = document.getElementById('notesInput').value;
+  save();
+  updateMinimap();
+}
+
+function save() {
+  localStorage.setItem('review_data', JSON.stringify(data));
+}
+
+// ── PROGRESS ──
+function updateProgress() {
+  const done = data.filter(r =>
+    r.is_realistic !== null &&
+    r.is_valid_kotlin !== null &&
+    r.property_names_correct !== null &&
+    r.quality_level !== null
+  ).length;
+  const pct = (done / data.length) * 100;
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('progressText').textContent = `${done} / ${data.length} reviewed`;
+}
+
+// ── MINIMAP ──
+function buildMinimap() {
+  const map = document.getElementById('minimap');
+  map.innerHTML = '';
+  data.forEach((_, i) => {
+    const dot = document.createElement('div');
+    dot.className = 'minimap-dot pending';
+    dot.title = `#${i + 1}`;
+    dot.onclick = () => { currentIdx = i; render(); };
+    map.appendChild(dot);
+  });
+}
+
+function updateMinimap() {
+  const dots = document.querySelectorAll('.minimap-dot');
+  data.forEach((r, i) => {
+    const dot = dots[i];
+    if (!dot) return;
+    dot.className = 'minimap-dot';
+    const fields = [r.is_realistic, r.is_valid_kotlin, r.property_names_correct, r.quality_level];
+    const filled = fields.filter(f => f !== null && f !== undefined).length;
+    if (filled === 4) dot.classList.add('done');
+    else if (filled > 0) dot.classList.add('partial');
+    else dot.classList.add('pending');
+    if (i === currentIdx) dot.classList.add('current');
+  });
+}
+
+// ── EXPORT ──
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'human_review_annotated.json';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function exportStats() {
+  const done = data.filter(r => r.is_realistic !== null && r.is_valid_kotlin !== null && r.property_names_correct !== null && r.quality_level !== null);
+  const total = data.length;
+  const realistic = done.filter(r => r.is_realistic === true).length;
+  const validKotlin = done.filter(r => r.is_valid_kotlin === true).length;
+  const propNames = done.filter(r => r.property_names_correct === true).length;
+  const qualDist = {};
+  done.forEach(r => { qualDist[r.quality_level] = (qualDist[r.quality_level] || 0) + 1; });
+
+  const n = done.length || 1;
+  let html = `
+    <div><b>Reviewed:</b> ${done.length} / ${total} (${(done.length/total*100).toFixed(0)}%)</div>
+    <div><b>Realistic:</b> ${realistic} / ${n} (${(realistic/n*100).toFixed(1)}%)</div>
+    <div><b>Valid Kotlin:</b> ${validKotlin} / ${n} (${(validKotlin/n*100).toFixed(1)}%)</div>
+    <div><b>Property Names Correct:</b> ${propNames} / ${n} (${(propNames/n*100).toFixed(1)}%)</div>
+    <hr style="border-color:var(--border);margin:10px 0;">
+    <div><b>Quality Distribution:</b></div>
+  `;
+  for (const [k, v] of Object.entries(qualDist).sort((a, b) => b[1] - a[1])) {
+    html += `<div>&nbsp;&nbsp;${k}: ${v} (${(v/n*100).toFixed(1)}%)</div>`;
+  }
+  document.getElementById('statsContent').innerHTML = html;
+  document.getElementById('statsModal').classList.remove('hidden');
+}
+</script>
+</body>
+</html>

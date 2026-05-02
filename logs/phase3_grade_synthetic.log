@@ -1,0 +1,722 @@
+2026-03-09 15:38:10,665 | INFO     | ============================================================
+2026-03-09 15:38:10,665 | INFO     | Phase 4 – Multi-Model Grading
+2026-03-09 15:38:10,668 | INFO     |   Dataset: B
+2026-03-09 15:38:10,668 | INFO     |   Temperature: 0.0
+2026-03-09 15:38:10,668 | INFO     |   Max tokens: 200
+2026-03-09 15:38:10,668 | INFO     |   Mode: FULL
+2026-03-09 15:38:10,668 | INFO     | ============================================================
+2026-03-09 15:38:10,703 | INFO     |   Loaded 1133 records from synthetic_deduped_B.json
+2026-03-09 15:38:10,706 | INFO     |   Loaded 26 rubrics
+2026-03-09 15:38:10,706 | INFO     |   Models: ['gemini-3.1-pro-preview']
+2026-03-09 15:38:10,708 | INFO     | ------------------------------------------------------------
+2026-03-09 15:38:10,708 | INFO     | Grading with gemini/gemini-3.1-pro-preview...
+2026-03-09 15:38:10,717 | INFO     |   Resumed from checkpoint: 750 records already graded
+2026-03-09 15:38:39,639 | WARNING  |   [752/1133] exam2_q10 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:39:06,598 | WARNING  |   [756/1133] exam2_q11 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:39:34,798 | WARNING  |   [760/1133] exam2_q11 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:39:34,798 | INFO     |   [gemini/gemini-3.1-pro-preview] 760/1133 (success=757, fail=3)
+2026-03-09 15:40:27,049 | INFO     |   [gemini/gemini-3.1-pro-preview] 770/1133 (success=767, fail=3)
+2026-03-09 15:40:40,085 | WARNING  |   [772/1133] exam2_q11 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:41:31,260 | INFO     |   [gemini/gemini-3.1-pro-preview] 780/1133 (success=776, fail=4)
+2026-03-09 15:42:21,085 | WARNING  |   [788/1133] exam2_q11 — parse failed, raw: {
+  "total_score
+2026-03-09 15:42:34,574 | WARNING  |   [790/1133] exam2_q11 — parse failed, raw: {
+  "total_score
+2026-03-09 15:42:34,574 | INFO     |   [gemini/gemini-3.1-pro-preview] 790/1133 (success=784, fail=6)
+2026-03-09 15:43:11,538 | WARNING  |   [796/1133] exam2_q11 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:43:33,329 | WARNING  |   [799/1133] exam2_q11 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:43:39,986 | INFO     |   [gemini/gemini-3.1-pro-preview] 800/1133 (success=792, fail=8)
+2026-03-09 15:43:40,040 | INFO     |   Checkpoint saved (800 records)
+2026-03-09 15:44:08,161 | WARNING  |   [804/1133] exam2_q11 — parse failed, raw: {
+  "total_score
+2026-03-09 15:44:40,648 | INFO     |   [gemini/gemini-3.1-pro-preview] 810/1133 (success=801, fail=9)
+2026-03-09 15:45:09,103 | WARNING  |   [815/1133] exam2_q12 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:45:34,529 | INFO     |   [gemini/gemini-3.1-pro-preview] 820/1133 (success=810, fail=10)
+2026-03-09 15:45:49,710 | WARNING  |   [822/1133] exam2_q12 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:46:10,160 | WARNING  |   [826/1133] exam2_q12 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:46:17,619 | WARNING  |   [827/1133] exam2_q12 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:46:36,343 | INFO     |   [gemini/gemini-3.1-pro-preview] 830/1133 (success=817, fail=13)
+2026-03-09 15:47:18,009 | INFO     |   [gemini/gemini-3.1-pro-preview] 840/1133 (success=827, fail=13)
+2026-03-09 15:48:00,692 | INFO     |   [gemini/gemini-3.1-pro-preview] 850/1133 (success=837, fail=13)
+2026-03-09 15:48:00,749 | INFO     |   Checkpoint saved (850 records)
+2026-03-09 15:48:42,549 | INFO     |   [gemini/gemini-3.1-pro-preview] 860/1133 (success=847, fail=13)
+2026-03-09 15:49:27,247 | INFO     |   [gemini/gemini-3.1-pro-preview] 870/1133 (success=857, fail=13)
+2026-03-09 15:50:12,386 | INFO     |   [gemini/gemini-3.1-pro-preview] 880/1133 (success=867, fail=13)
+2026-03-09 15:50:59,667 | WARNING  |   [890/1133] exam3_q2 — parse failed, raw: {
+  "total_score":
+2026-03-09 15:50:59,667 | INFO     |   [gemini/gemini-3.1-pro-preview] 890/1133 (success=876, fail=14)
+2026-03-09 15:51:50,038 | INFO     |   [gemini/gemini-3.1-pro-preview] 900/1133 (success=886, fail=14)
+2026-03-09 15:51:50,088 | INFO     |   Checkpoint saved (900 records)
+2026-03-09 15:52:36,090 | INFO     |   [gemini/gemini-3.1-pro-preview] 910/1133 (success=896, fail=14)
+2026-03-09 15:52:52,260 | WARNING  |   [913/1133] exam3_q2 — parse failed, raw: {
+  "total_score
+2026-03-09 15:53:22,734 | INFO     |   [gemini/gemini-3.1-pro-preview] 920/1133 (success=905, fail=15)
+2026-03-09 15:53:38,648 | WARNING  |   [923/1133] exam3_q2 — parse failed, raw: {
+  "total_score
+2026-03-09 15:54:11,416 | INFO     |   [gemini/gemini-3.1-pro-preview] 930/1133 (success=914, fail=16)
+2026-03-09 15:54:56,762 | INFO     |   [gemini/gemini-3.1-pro-preview] 940/1133 (success=924, fail=16)
+2026-03-09 15:55:42,519 | INFO     |   [gemini/gemini-3.1-pro-preview] 950/1133 (success=934, fail=16)
+2026-03-09 15:55:42,591 | INFO     |   Checkpoint saved (950 records)
+2026-03-09 15:56:26,483 | INFO     |   [gemini/gemini-3.1-pro-preview] 960/1133 (success=944, fail=16)
+2026-03-09 15:57:08,084 | INFO     |   [gemini/gemini-3.1-pro-preview] 970/1133 (success=954, fail=16)
+2026-03-09 15:58:43,301 | INFO     |   [gemini/gemini-3.1-pro-preview] 980/1133 (success=964, fail=16)
+2026-03-09 15:59:37,419 | INFO     |   [gemini/gemini-3.1-pro-preview] 990/1133 (success=974, fail=16)
+2026-03-09 16:00:20,919 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m39.176375881s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28779
+}
+]. Retrying in 5.0s...
+2026-03-09 16:00:26,131 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m33.89227638s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28773
+}
+]. Retrying in 10.0s...
+2026-03-09 16:00:36,365 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m23.658976258s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28763
+}
+]. Retrying in 20.0s...
+2026-03-09 16:00:36,365 | ERROR    |   [1000/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m23.658976258s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28763
+}
+]
+2026-03-09 16:00:36,605 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m23.418661264s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28763
+}
+]. Retrying in 5.0s...
+2026-03-09 16:00:41,858 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m18.170813552s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28758
+}
+]. Retrying in 10.0s...
+2026-03-09 16:00:52,091 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m7.928622534s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28747
+}
+]. Retrying in 20.0s...
+2026-03-09 16:00:52,094 | ERROR    |   [1001/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m7.928622534s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28747
+}
+]
+2026-03-09 16:00:52,397 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m7.626303231s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28747
+}
+]. Retrying in 5.0s...
+2026-03-09 16:00:57,633 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h59m2.389194163s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28742
+}
+]. Retrying in 10.0s...
+2026-03-09 16:01:08,015 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m52.009538856s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28732
+}
+]. Retrying in 20.0s...
+2026-03-09 16:01:08,019 | ERROR    |   [1002/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m52.009538856s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28732
+}
+]
+2026-03-09 16:01:08,257 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m51.767003446s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28731
+}
+]. Retrying in 5.0s...
+2026-03-09 16:01:13,581 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m46.439236078s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28726
+}
+]. Retrying in 10.0s...
+2026-03-09 16:01:23,830 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m36.192472419s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28716
+}
+]. Retrying in 20.0s...
+2026-03-09 16:01:23,830 | ERROR    |   [1003/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m36.192472419s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28716
+}
+]
+2026-03-09 16:01:24,139 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m35.877147289s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28715
+}
+]. Retrying in 5.0s...
+2026-03-09 16:01:29,361 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m30.663401141s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28710
+}
+]. Retrying in 10.0s...
+2026-03-09 16:01:39,665 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m20.362026894s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28700
+}
+]. Retrying in 20.0s...
+2026-03-09 16:01:39,668 | ERROR    |   [1004/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m20.362026894s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28700
+}
+]
+2026-03-09 16:01:39,978 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m20.048761514s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28700
+}
+]. Retrying in 5.0s...
+2026-03-09 16:01:45,210 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m14.812490052s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28694
+}
+]. Retrying in 10.0s...
+2026-03-09 16:01:55,519 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m4.501286098s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28684
+}
+]. Retrying in 20.0s...
+2026-03-09 16:01:55,523 | ERROR    |   [1005/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m4.501286098s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28684
+}
+]
+2026-03-09 16:01:55,839 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h58m4.184709805s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28684
+}
+]. Retrying in 5.0s...
+2026-03-09 16:02:07,387 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m52.634260571s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28672
+}
+]. Retrying in 5.0s...
+2026-03-09 16:02:12,666 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m47.381543775s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28667
+}
+]. Retrying in 10.0s...
+2026-03-09 16:02:22,879 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m37.143866799s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28657
+}
+]. Retrying in 20.0s...
+2026-03-09 16:02:22,881 | ERROR    |   [1007/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m37.143866799s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28657
+}
+]
+2026-03-09 16:02:23,236 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m36.786339807s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28656
+}
+]. Retrying in 5.0s...
+2026-03-09 16:02:35,865 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m24.157919614s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28644
+}
+]. Retrying in 5.0s...
+2026-03-09 16:02:41,176 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m18.849788888s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28638
+}
+]. Retrying in 10.0s...
+2026-03-09 16:02:51,377 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m8.645289204s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28628
+}
+]. Retrying in 20.0s...
+2026-03-09 16:02:51,379 | ERROR    |   [1009/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m8.645289204s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28628
+}
+]
+2026-03-09 16:02:56,415 | INFO     |   [gemini/gemini-3.1-pro-preview] 1010/1133 (success=986, fail=24)
+2026-03-09 16:02:56,960 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h57m3.064821238s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28623
+}
+]. Retrying in 5.0s...
+2026-03-09 16:03:02,203 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m57.823457851s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28617
+}
+]. Retrying in 10.0s...
+2026-03-09 16:03:12,579 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m47.448742584s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28607
+}
+]. Retrying in 20.0s...
+2026-03-09 16:03:12,579 | ERROR    |   [1011/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m47.448742584s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28607
+}
+]
+2026-03-09 16:03:12,810 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m47.222377726s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28607
+}
+]. Retrying in 5.0s...
+2026-03-09 16:03:18,128 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m41.910599876s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28601
+}
+]. Retrying in 10.0s...
+2026-03-09 16:03:28,477 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m31.544845973s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28591
+}
+]. Retrying in 20.0s...
+2026-03-09 16:03:28,479 | ERROR    |   [1012/1133] exam3_q4 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m31.544845973s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28591
+}
+]
+2026-03-09 16:03:28,689 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m31.332761522s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28591
+}
+]. Retrying in 5.0s...
+2026-03-09 16:03:33,929 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m26.095517592s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28586
+}
+]. Retrying in 10.0s...
+2026-03-09 16:03:48,757 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m11.26903355s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28571
+}
+]. Retrying in 5.0s...
+2026-03-09 16:03:54,107 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h56m5.914694928s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28565
+}
+]. Retrying in 10.0s...
+2026-03-09 16:04:04,379 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m55.644587175s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28555
+}
+]. Retrying in 20.0s...
+2026-03-09 16:04:04,380 | ERROR    |   [1014/1133] exam3_q5 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m55.644587175s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28555
+}
+]
+2026-03-09 16:04:04,728 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m55.292948932s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28555
+}
+]. Retrying in 5.0s...
+2026-03-09 16:04:09,990 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m50.038943583s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28550
+}
+]. Retrying in 10.0s...
+2026-03-09 16:04:20,209 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 3/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m39.814875012s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28539
+}
+]. Retrying in 20.0s...
+2026-03-09 16:04:20,210 | ERROR    |   [1015/1133] exam3_q5 — API failed: [gemini/gemini-3.1-pro-preview] All 3 attempts failed. Last error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m39.814875012s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28539
+}
+]
+2026-03-09 16:04:21,032 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 1/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m39.033720194s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28539
+}
+]. Retrying in 5.0s...
+2026-03-09 16:04:26,365 | WARNING  |   [gemini/gemini-3.1-pro-preview] Attempt 2/3 failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 250, model: gemini-3.1-pro
+Please retry in 7h55m33.654864488s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+}
+, retry_delay {
+  seconds: 28533
+}
+]. Retrying in 10.0s...

@@ -1,0 +1,248 @@
+2026-03-03 23:00:16,753 | INFO     | ============================================================
+2026-03-03 23:00:16,753 | INFO     | STEP 1 — Sample Selection
+2026-03-03 23:00:16,755 | INFO     | ============================================================
+2026-03-03 23:00:16,757 | INFO     |   Loaded 125 records from exam 1
+2026-03-03 23:00:16,757 | INFO     |   Loaded 211 records from exam 2
+2026-03-03 23:00:16,761 | INFO     |   Loaded 125 records from exam 3
+2026-03-03 23:00:16,761 | INFO     |   Total authentic records: 461
+2026-03-03 23:00:16,761 | INFO     |   Questions found: 26
+2026-03-03 23:00:16,761 | INFO     |   exam1_q1: selected scores [1.0, 2.75] (max=3.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q2: selected scores [1.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q3: selected scores [0.5, 1.0] (max=1.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q4: selected scores [0.25, 1.0] (max=1.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q5: selected scores [1.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q6: selected scores [1.0, 5.0] (max=6.0)
+2026-03-03 23:00:16,761 | INFO     |   exam1_q7: selected scores [2.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q1: selected scores [0.75, 4.0] (max=4.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q10: selected scores [0.0, 1.75] (max=2.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q11: selected scores [0.5, 1.5] (max=2.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q12: selected scores [0.0, 1.75] (max=2.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q2: selected scores [0.75, 1.0] (max=1.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q3: selected scores [0.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,761 | INFO     |   exam2_q4: selected scores [1.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,769 | INFO     |   exam2_q5: selected scores [0.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,770 | INFO     |   exam2_q6: selected scores [1.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,770 | INFO     |   exam2_q7: selected scores [0.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,770 | INFO     |   exam2_q8: selected scores [0.0, 1.0] (max=1.0)
+2026-03-03 23:00:16,770 | INFO     |   exam2_q9: selected scores [0.5, 1.0] (max=1.0)
+2026-03-03 23:00:16,772 | INFO     |   exam3_q1: selected scores [1.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,772 | INFO     |   exam3_q2: selected scores [1.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,772 | INFO     |   exam3_q3: selected scores [0.75, 2.0] (max=2.0)
+2026-03-03 23:00:16,772 | INFO     |   exam3_q4: selected scores [2.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,773 | INFO     |   exam3_q5: selected scores [1.0, 1.25] (max=2.0)
+2026-03-03 23:00:16,773 | INFO     |   exam3_q6: selected scores [0.75, 4.0] (max=4.0)
+2026-03-03 23:00:16,773 | INFO     |   exam3_q7: selected scores [2.0, 2.0] (max=2.0)
+2026-03-03 23:00:16,776 | INFO     | 
+  Sampled 52 cases → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\mini_experiment_sample.json
+2026-03-03 23:00:16,776 | INFO     | ============================================================
+2026-03-03 23:00:16,776 | INFO     | STEP 2 — Dual Grading Protocol
+2026-03-03 23:00:16,776 | INFO     | ============================================================
+2026-03-03 23:00:16,776 | INFO     |   Model: openai/gpt-5.2
+2026-03-03 23:00:16,778 | INFO     |   Temperature: 0.0
+2026-03-03 23:00:16,795 | INFO     |   Loaded 52 sample cases
+2026-03-03 23:00:16,802 | INFO     |   [1/52] exam1_q1 (student 17, instructor=1.0/3.0)
+2026-03-03 23:00:20,452 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:00:23,449 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:00:23,751 | INFO     |   [2/52] exam1_q1 (student 3, instructor=2.75/3.0)
+2026-03-03 23:00:26,547 | INFO     |     A (no rubric):   model=0.5, err=2.25
+2026-03-03 23:00:28,995 | INFO     |     B (with rubric): model=1.0, err=1.75
+2026-03-03 23:00:29,297 | INFO     |   [3/52] exam1_q2 (student 3, instructor=1.0/1.0)
+2026-03-03 23:00:31,551 | INFO     |     A (no rubric):   model=0.0, err=1.0
+2026-03-03 23:00:34,738 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:00:35,043 | INFO     |   [4/52] exam1_q2 (student 14, instructor=1.0/1.0)
+2026-03-03 23:00:37,098 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:00:39,877 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:00:40,181 | INFO     |   [5/52] exam1_q3 (student 14, instructor=0.5/1.0)
+2026-03-03 23:00:42,114 | INFO     |     A (no rubric):   model=0.0, err=0.5
+2026-03-03 23:00:44,000 | INFO     |     B (with rubric): model=0.0, err=0.5
+2026-03-03 23:00:44,301 | INFO     |   [6/52] exam1_q3 (student 5, instructor=1.0/1.0)
+2026-03-03 23:00:50,023 | INFO     |     A (no rubric):   model=0.6, err=0.4
+2026-03-03 23:00:52,065 | INFO     |     B (with rubric): model=0.7, err=0.3
+2026-03-03 23:00:52,367 | INFO     |   [7/52] exam1_q4 (student 17, instructor=0.25/1.0)
+2026-03-03 23:00:54,191 | INFO     |     A (no rubric):   model=0.1, err=0.15
+2026-03-03 23:00:56,245 | INFO     |     B (with rubric): model=0.0, err=0.25
+2026-03-03 23:00:56,548 | INFO     |   [8/52] exam1_q4 (student 19, instructor=1.0/1.0)
+2026-03-03 23:00:58,336 | INFO     |     A (no rubric):   model=1.0, err=0.0
+2026-03-03 23:01:00,244 | INFO     |     B (with rubric): model=1.0, err=0.0
+2026-03-03 23:01:00,550 | INFO     |   [9/52] exam1_q5 (student 3, instructor=1.0/2.0)
+2026-03-03 23:01:02,258 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:01:04,325 | INFO     |     B (with rubric): model=0.5, err=0.5
+2026-03-03 23:01:04,635 | INFO     |   [10/52] exam1_q5 (student 18, instructor=2.0/2.0)
+2026-03-03 23:01:06,444 | INFO     |     A (no rubric):   model=1.5, err=0.5
+2026-03-03 23:01:09,141 | INFO     |     B (with rubric): model=2.0, err=0.0
+2026-03-03 23:01:09,447 | INFO     |   [11/52] exam1_q6 (student 17, instructor=1.0/6.0)
+2026-03-03 23:01:11,191 | INFO     |     A (no rubric):   model=1.0, err=0.0
+2026-03-03 23:01:13,342 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:01:13,644 | INFO     |   [12/52] exam1_q6 (student 12, instructor=5.0/6.0)
+2026-03-03 23:01:15,427 | INFO     |     A (no rubric):   model=2.0, err=3.0
+2026-03-03 23:01:17,315 | INFO     |     B (with rubric): model=2.0, err=3.0
+2026-03-03 23:01:17,616 | INFO     |   [13/52] exam1_q7 (student 1, instructor=2.0/2.0)
+2026-03-03 23:01:19,449 | INFO     |     A (no rubric):   model=0.6, err=1.4
+2026-03-03 23:01:21,457 | INFO     |     B (with rubric): model=0.5, err=1.5
+2026-03-03 23:01:21,758 | INFO     |   [14/52] exam1_q7 (student 14, instructor=2.0/2.0)
+2026-03-03 23:01:23,534 | INFO     |     A (no rubric):   model=1.0, err=1.0
+2026-03-03 23:01:25,791 | INFO     |     B (with rubric): model=0.5, err=1.5
+2026-03-03 23:01:26,095 | INFO     |   [15/52] exam2_q1 (student 6, instructor=0.75/4.0)
+2026-03-03 23:01:27,791 | INFO     |     A (no rubric):   model=0.0, err=0.75
+2026-03-03 23:01:30,034 | INFO     |     B (with rubric): model=0.0, err=0.75
+2026-03-03 23:01:30,335 | INFO     |   [16/52] exam2_q1 (student 1, instructor=4.0/4.0)
+2026-03-03 23:01:31,976 | INFO     |     A (no rubric):   model=2.0, err=2.0
+2026-03-03 23:01:33,823 | INFO     |     B (with rubric): model=1.0, err=3.0
+2026-03-03 23:01:34,125 | INFO     |   [17/52] exam2_q10 (student 4, instructor=0.0/2.0)
+2026-03-03 23:01:35,869 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:01:37,919 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:01:38,221 | INFO     |   [18/52] exam2_q10 (student 12, instructor=1.75/2.0)
+2026-03-03 23:01:40,068 | INFO     |     A (no rubric):   model=0.0, err=1.75
+2026-03-03 23:01:41,850 | INFO     |     B (with rubric): model=0.0, err=1.75
+2026-03-03 23:01:42,152 | INFO     |   [19/52] exam2_q11 (student 2, instructor=0.5/2.0)
+2026-03-03 23:01:43,807 | INFO     |     A (no rubric):   model=0.0, err=0.5
+2026-03-03 23:01:45,799 | INFO     |     B (with rubric): model=0.0, err=0.5
+2026-03-03 23:01:46,104 | INFO     |   [20/52] exam2_q11 (student 6, instructor=1.5/2.0)
+2026-03-03 23:01:48,023 | INFO     |     A (no rubric):   model=0.0, err=1.5
+2026-03-03 23:01:50,223 | INFO     |     B (with rubric): model=0.5, err=1.0
+2026-03-03 23:01:50,524 | INFO     |   [21/52] exam2_q12 (student 19, instructor=0.0/2.0)
+2026-03-03 23:01:52,867 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:01:54,912 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:01:55,217 | INFO     |   [22/52] exam2_q12 (student 15, instructor=1.75/2.0)
+2026-03-03 23:01:57,287 | INFO     |     A (no rubric):   model=0.5, err=1.25
+2026-03-03 23:01:59,701 | INFO     |     B (with rubric): model=0.5, err=1.25
+2026-03-03 23:02:00,002 | INFO     |   [23/52] exam2_q2 (student 10, instructor=0.75/1.0)
+2026-03-03 23:02:01,821 | INFO     |     A (no rubric):   model=0.0, err=0.75
+2026-03-03 23:02:04,541 | INFO     |     B (with rubric): model=0.0, err=0.75
+2026-03-03 23:02:04,845 | INFO     |   [24/52] exam2_q2 (student 12, instructor=1.0/1.0)
+2026-03-03 23:02:06,953 | INFO     |     A (no rubric):   model=0.3, err=0.7
+2026-03-03 23:02:09,044 | INFO     |     B (with rubric): model=0.5, err=0.5
+2026-03-03 23:02:09,347 | INFO     |   [25/52] exam2_q3 (student 10, instructor=0.0/1.0)
+2026-03-03 23:02:11,138 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:02:14,593 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:02:14,895 | INFO     |   [26/52] exam2_q3 (student 19, instructor=1.0/1.0)
+2026-03-03 23:02:16,827 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:02:19,080 | INFO     |     B (with rubric): model=0.8, err=0.2
+2026-03-03 23:02:19,383 | INFO     |   [27/52] exam2_q4 (student 2, instructor=1.0/1.0)
+2026-03-03 23:02:21,125 | INFO     |     A (no rubric):   model=1.0, err=0.0
+2026-03-03 23:02:23,059 | INFO     |     B (with rubric): model=1.0, err=0.0
+2026-03-03 23:02:23,361 | INFO     |   [28/52] exam2_q4 (student 9, instructor=1.0/1.0)
+2026-03-03 23:02:25,132 | INFO     |     A (no rubric):   model=0.2, err=0.8
+2026-03-03 23:02:27,410 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:02:27,711 | INFO     |   [29/52] exam2_q5 (student 3, instructor=0.0/1.0)
+2026-03-03 23:02:33,872 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:02:36,079 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:02:36,380 | INFO     |   [30/52] exam2_q5 (student 14, instructor=1.0/1.0)
+2026-03-03 23:02:38,769 | INFO     |     A (no rubric):   model=1.0, err=0.0
+2026-03-03 23:02:41,392 | INFO     |     B (with rubric): model=1.0, err=0.0
+2026-03-03 23:02:41,695 | INFO     |   [31/52] exam2_q6 (student 2, instructor=1.0/1.0)
+2026-03-03 23:02:43,920 | INFO     |     A (no rubric):   model=0.4, err=0.6
+2026-03-03 23:02:46,468 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:02:46,770 | INFO     |   [32/52] exam2_q6 (student 7, instructor=1.0/1.0)
+2026-03-03 23:02:49,092 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:02:51,547 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:02:51,848 | INFO     |   [33/52] exam2_q7 (student 10, instructor=0.0/1.0)
+2026-03-03 23:02:53,995 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:02:56,914 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:02:57,216 | INFO     |   [34/52] exam2_q7 (student 1, instructor=1.0/1.0)
+2026-03-03 23:02:59,731 | INFO     |     A (no rubric):   model=0.4, err=0.6
+2026-03-03 23:03:02,297 | INFO     |     B (with rubric): model=0.4, err=0.6
+2026-03-03 23:03:02,599 | INFO     |   [35/52] exam2_q8 (student 15, instructor=0.0/1.0)
+2026-03-03 23:03:05,074 | INFO     |     A (no rubric):   model=0.0, err=0.0
+2026-03-03 23:03:08,489 | INFO     |     B (with rubric): model=0.0, err=0.0
+2026-03-03 23:03:08,791 | INFO     |   [36/52] exam2_q8 (student 7, instructor=1.0/1.0)
+2026-03-03 23:03:11,129 | INFO     |     A (no rubric):   model=0.6, err=0.4
+2026-03-03 23:03:14,290 | INFO     |     B (with rubric): model=0.5, err=0.5
+2026-03-03 23:03:14,593 | INFO     |   [37/52] exam2_q9 (student 3, instructor=0.5/1.0)
+2026-03-03 23:03:17,393 | INFO     |     A (no rubric):   model=0.0, err=0.5
+2026-03-03 23:03:20,314 | INFO     |     B (with rubric): model=0.0, err=0.5
+2026-03-03 23:03:20,615 | INFO     |   [38/52] exam2_q9 (student 6, instructor=1.0/1.0)
+2026-03-03 23:03:22,680 | INFO     |     A (no rubric):   model=0.2, err=0.8
+2026-03-03 23:03:25,343 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:03:25,647 | INFO     |   [39/52] exam3_q1 (student 10, instructor=1.0/2.0)
+2026-03-03 23:03:37,101 | INFO     |     A (no rubric):   model=1.0, err=0.0
+2026-03-03 23:03:40,249 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:03:40,552 | INFO     |   [40/52] exam3_q1 (student 11, instructor=2.0/2.0)
+2026-03-03 23:03:42,837 | INFO     |     A (no rubric):   model=2.0, err=0.0
+2026-03-03 23:03:45,620 | INFO     |     B (with rubric): model=2.0, err=0.0
+2026-03-03 23:03:45,922 | INFO     |   [41/52] exam3_q2 (student 15, instructor=1.0/2.0)
+2026-03-03 23:03:48,557 | INFO     |     A (no rubric):   model=0.5, err=0.5
+2026-03-03 23:03:50,942 | INFO     |     B (with rubric): model=0.0, err=1.0
+2026-03-03 23:03:51,244 | INFO     |   [42/52] exam3_q2 (student 20, instructor=2.0/2.0)
+2026-03-03 23:03:54,517 | INFO     |     A (no rubric):   model=2.0, err=0.0
+2026-03-03 23:03:56,416 | INFO     |     B (with rubric): model=2.0, err=0.0
+2026-03-03 23:03:56,718 | INFO     |   [43/52] exam3_q3 (student 17, instructor=0.75/2.0)
+2026-03-03 23:03:58,336 | INFO     |     A (no rubric):   model=0.0, err=0.75
+2026-03-03 23:04:00,462 | INFO     |     B (with rubric): model=0.0, err=0.75
+2026-03-03 23:04:00,771 | INFO     |   [44/52] exam3_q3 (student 9, instructor=2.0/2.0)
+2026-03-03 23:04:02,313 | INFO     |     A (no rubric):   model=1.0, err=1.0
+2026-03-03 23:04:04,389 | INFO     |     B (with rubric): model=1.0, err=1.0
+2026-03-03 23:04:04,691 | INFO     |   [45/52] exam3_q4 (student 13, instructor=2.0/2.0)
+2026-03-03 23:04:06,077 | INFO     |     A (no rubric):   model=1.0, err=1.0
+2026-03-03 23:04:07,718 | INFO     |     B (with rubric): model=0.5, err=1.5
+2026-03-03 23:04:08,021 | INFO     |   [46/52] exam3_q4 (student 12, instructor=2.0/2.0)
+2026-03-03 23:04:09,864 | INFO     |     A (no rubric):   model=1.0, err=1.0
+2026-03-03 23:04:11,735 | INFO     |     B (with rubric): model=0.5, err=1.5
+2026-03-03 23:04:12,036 | INFO     |   [47/52] exam3_q5 (student 12, instructor=1.0/2.0)
+2026-03-03 23:04:13,437 | INFO     |     A (no rubric):   model=2.0, err=1.0
+2026-03-03 23:04:15,173 | INFO     |     B (with rubric): model=2.0, err=1.0
+2026-03-03 23:04:15,482 | INFO     |   [48/52] exam3_q5 (student 7, instructor=1.25/2.0)
+2026-03-03 23:04:16,835 | INFO     |     A (no rubric):   model=2.0, err=0.75
+2026-03-03 23:04:18,475 | INFO     |     B (with rubric): model=1.0, err=0.25
+2026-03-03 23:04:18,778 | INFO     |   [49/52] exam3_q6 (student 17, instructor=0.75/4.0)
+2026-03-03 23:04:20,525 | INFO     |     A (no rubric):   model=0.0, err=0.75
+2026-03-03 23:04:23,922 | INFO     |     B (with rubric): model=0.0, err=0.75
+2026-03-03 23:04:24,229 | INFO     |   [50/52] exam3_q6 (student 19, instructor=4.0/4.0)
+2026-03-03 23:04:26,580 | INFO     |     A (no rubric):   model=4.0, err=0.0
+2026-03-03 23:04:29,235 | INFO     |     B (with rubric): model=4.0, err=0.0
+2026-03-03 23:04:29,536 | INFO     |   [51/52] exam3_q7 (student 17, instructor=2.0/2.0)
+2026-03-03 23:04:32,264 | INFO     |     A (no rubric):   model=0.0, err=2.0
+2026-03-03 23:04:38,711 | INFO     |     B (with rubric): model=0.5, err=1.5
+2026-03-03 23:04:39,014 | INFO     |   [52/52] exam3_q7 (student 15, instructor=2.0/2.0)
+2026-03-03 23:04:40,599 | INFO     |     A (no rubric):   model=0.5, err=1.5
+2026-03-03 23:04:48,585 | INFO     |     B (with rubric): model=1.0, err=1.0
+2026-03-03 23:04:48,889 | INFO     | 
+  Saved no-rubric results → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\mini_no_rubric_results.json
+2026-03-03 23:04:48,894 | INFO     |   Saved with-rubric results → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\mini_with_rubric_results.json
+2026-03-03 23:04:48,894 | INFO     | ============================================================
+2026-03-03 23:04:48,894 | INFO     | STEP 3 — Alignment Analysis
+2026-03-03 23:04:48,896 | INFO     | ============================================================
+2026-03-03 23:04:48,936 | INFO     |   Saved comparison → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\mini_experiment_comparison.json
+2026-03-03 23:04:48,936 | INFO     | ------------------------------------------------------------
+2026-03-03 23:04:48,936 | INFO     | RESULTS
+2026-03-03 23:04:48,936 | INFO     | ------------------------------------------------------------
+2026-03-03 23:04:48,939 | INFO     |   Metric                            No Rubric  With Rubric
+2026-03-03 23:04:48,939 | INFO     |   ------------------------------ ------------ ------------
+2026-03-03 23:04:48,939 | INFO     |   Valid cases                              52           52
+2026-03-03 23:04:48,939 | INFO     |   Parse failures                            0            0
+2026-03-03 23:04:48,940 | INFO     |   MAE vs instructor                    0.6894       0.7663
+2026-03-03 23:04:48,940 | INFO     |   Exact match rate                     26.92%        25.0%
+2026-03-03 23:04:48,941 | INFO     |   Within ±0.5 rate                     51.92%       44.23%
+2026-03-03 23:04:48,942 | INFO     | 
+2026-03-03 23:04:48,942 | INFO     |   DECISION: NO_RUBRIC
+2026-03-03 23:04:48,942 | INFO     |   REASON:   No-rubric MAE (0.6894) < With-rubric MAE (0.7663)
+2026-03-03 23:04:48,942 | INFO     | 
+2026-03-03 23:04:48,942 | INFO     |   Per-question MAE comparison:
+2026-03-03 23:04:48,942 | INFO     |     exam1_q1        no_rubric=1.375    with_rubric=1.375   
+2026-03-03 23:04:48,942 | INFO     |     exam1_q2        no_rubric=0.75     with_rubric=1.0      ← no-rubric better
+2026-03-03 23:04:48,942 | INFO     |     exam1_q3        no_rubric=0.45     with_rubric=0.4      ← rubric better
+2026-03-03 23:04:48,942 | INFO     |     exam1_q4        no_rubric=0.075    with_rubric=0.125    ← no-rubric better
+2026-03-03 23:04:48,942 | INFO     |     exam1_q5        no_rubric=0.5      with_rubric=0.25     ← rubric better
+2026-03-03 23:04:48,942 | INFO     |     exam1_q6        no_rubric=1.5      with_rubric=2.0      ← no-rubric better
+2026-03-03 23:04:48,942 | INFO     |     exam1_q7        no_rubric=1.2      with_rubric=1.5      ← no-rubric better
+2026-03-03 23:04:48,948 | INFO     |     exam2_q1        no_rubric=1.375    with_rubric=1.875    ← no-rubric better
+2026-03-03 23:04:48,948 | INFO     |     exam2_q10       no_rubric=0.875    with_rubric=0.875   
+2026-03-03 23:04:48,948 | INFO     |     exam2_q11       no_rubric=1.0      with_rubric=0.75     ← rubric better
+2026-03-03 23:04:48,948 | INFO     |     exam2_q12       no_rubric=0.625    with_rubric=0.625   
+2026-03-03 23:04:48,950 | INFO     |     exam2_q2        no_rubric=0.725    with_rubric=0.625    ← rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam2_q3        no_rubric=0.25     with_rubric=0.1      ← rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam2_q4        no_rubric=0.4      with_rubric=0.5      ← no-rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam2_q5        no_rubric=0.0      with_rubric=0.0     
+2026-03-03 23:04:48,950 | INFO     |     exam2_q6        no_rubric=0.55     with_rubric=1.0      ← no-rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam2_q7        no_rubric=0.3      with_rubric=0.3     
+2026-03-03 23:04:48,950 | INFO     |     exam2_q8        no_rubric=0.2      with_rubric=0.25     ← no-rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam2_q9        no_rubric=0.65     with_rubric=0.75     ← no-rubric better
+2026-03-03 23:04:48,950 | INFO     |     exam3_q1        no_rubric=0.0      with_rubric=0.5      ← no-rubric better
+2026-03-03 23:04:48,954 | INFO     |     exam3_q2        no_rubric=0.25     with_rubric=0.5      ← no-rubric better
+2026-03-03 23:04:48,954 | INFO     |     exam3_q3        no_rubric=0.875    with_rubric=0.875   
+2026-03-03 23:04:48,956 | INFO     |     exam3_q4        no_rubric=1.0      with_rubric=1.5      ← no-rubric better
+2026-03-03 23:04:48,956 | INFO     |     exam3_q5        no_rubric=0.875    with_rubric=0.625    ← rubric better
+2026-03-03 23:04:48,956 | INFO     |     exam3_q6        no_rubric=0.375    with_rubric=0.375   
+2026-03-03 23:04:48,956 | INFO     |     exam3_q7        no_rubric=1.75     with_rubric=1.25     ← rubric better
+2026-03-03 23:04:48,956 | INFO     | 
+Mini-experiment complete. This is diagnostic only — no scores modified.

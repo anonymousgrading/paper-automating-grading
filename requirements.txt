@@ -1,0 +1,27 @@
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# LLM APIs
+openai>=1.30.0
+google-generativeai>=0.5.0
+anthropic>=0.25.0
+
+# Fine-tuning
+torch>=2.1.0
+transformers>=4.40.0
+peft>=0.10.0
+bitsandbytes>=0.43.0
+datasets>=2.18.0
+accelerate>=0.29.0
+
+# Evaluation
+scipy>=1.12.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# Interface
+flask>=3.0.0
+
+# Utilities
+tqdm>=4.66.0

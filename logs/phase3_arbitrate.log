@@ -1,0 +1,48 @@
+2026-03-17 12:03:45,904 | INFO     | ============================================================
+2026-03-17 12:03:45,904 | INFO     | Phase 4 – Arbitration
+2026-03-17 12:03:45,908 | INFO     |   Dataset: B
+2026-03-17 12:03:45,908 | INFO     |   Threshold: 0.2
+2026-03-17 12:03:45,908 | INFO     |   Models: ['gpt-5.2', 'gemini-3.1-pro-preview', 'deepseek-chat']
+2026-03-17 12:03:45,908 | INFO     | ============================================================
+2026-03-17 12:03:45,923 | INFO     |   Loaded 1133 records from grades_B_raw.json
+2026-03-17 12:03:45,958 | INFO     |   Saved final grades → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\grades_B_final.json
+2026-03-17 12:03:45,971 | INFO     |   Saved disagreements → C:\Users\dell\Desktop\Doc\Automating Gradding\Softwar\data\grading\grades_B_disagreements.json
+2026-03-17 12:03:45,971 | INFO     | ------------------------------------------------------------
+2026-03-17 12:03:45,971 | INFO     | SUMMARY
+2026-03-17 12:03:45,971 | INFO     | ------------------------------------------------------------
+2026-03-17 12:03:45,971 | INFO     |   Total records:   1133
+2026-03-17 12:03:45,971 | INFO     |   Agreed:          721 (63.6%)
+2026-03-17 12:03:45,971 | INFO     |   Disagreement:    412 (36.4%)
+2026-03-17 12:03:45,971 | INFO     |   Incomplete:      0 (0.0%)
+2026-03-17 12:03:45,971 | INFO     | 
+2026-03-17 12:03:45,972 | INFO     | Per-question breakdown:
+2026-03-17 12:03:45,972 | INFO     |   exam1_q1: 30 total, 25 agreed, 5 disagreed (17%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q2: 46 total, 26 agreed, 20 disagreed (43%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q3: 38 total, 19 agreed, 19 disagreed (50%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q4: 38 total, 9 agreed, 29 disagreed (76%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q5: 54 total, 38 agreed, 16 disagreed (30%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q6: 54 total, 54 agreed, 0 disagreed (0%)
+2026-03-17 12:03:45,972 | INFO     |   exam1_q7: 60 total, 51 agreed, 9 disagreed (15%)
+2026-03-17 12:03:45,972 | INFO     |   exam2_q1: 34 total, 25 agreed, 9 disagreed (26%)
+2026-03-17 12:03:45,972 | INFO     |   exam2_q10: 56 total, 7 agreed, 49 disagreed (88%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q11: 55 total, 5 agreed, 50 disagreed (91%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q12: 56 total, 33 agreed, 23 disagreed (41%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q2: 30 total, 14 agreed, 16 disagreed (53%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q3: 25 total, 14 agreed, 11 disagreed (44%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q4: 45 total, 41 agreed, 4 disagreed (9%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q5: 44 total, 32 agreed, 12 disagreed (27%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q6: 52 total, 49 agreed, 3 disagreed (6%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q7: 56 total, 31 agreed, 25 disagreed (45%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q8: 37 total, 35 agreed, 2 disagreed (5%)
+2026-03-17 12:03:45,973 | INFO     |   exam2_q9: 53 total, 48 agreed, 5 disagreed (9%)
+2026-03-17 12:03:45,973 | INFO     |   exam3_q1: 23 total, 16 agreed, 7 disagreed (30%)
+2026-03-17 12:03:45,973 | INFO     |   exam3_q2: 50 total, 28 agreed, 22 disagreed (44%)
+2026-03-17 12:03:45,973 | INFO     |   exam3_q3: 28 total, 24 agreed, 4 disagreed (14%)
+2026-03-17 12:03:45,974 | INFO     |   exam3_q4: 49 total, 16 agreed, 33 disagreed (67%)
+2026-03-17 12:03:45,974 | INFO     |   exam3_q5: 44 total, 36 agreed, 8 disagreed (18%)
+2026-03-17 12:03:45,974 | INFO     |   exam3_q6: 54 total, 32 agreed, 22 disagreed (41%)
+2026-03-17 12:03:45,974 | INFO     |   exam3_q7: 22 total, 13 agreed, 9 disagreed (41%)
+2026-03-17 12:03:45,974 | INFO     | 
+  Mean D across all records: 0.1692
+2026-03-17 12:03:45,974 | INFO     |   Mean final score (agreed): 1.93
+2026-03-17 12:03:45,974 | INFO     | Arbitration complete.
